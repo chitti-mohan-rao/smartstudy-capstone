@@ -1,0 +1,6 @@
+body{font-family:Arial,Helvetica,sans-serif;background:#f4f6f8;margin:0;padding:20px}
+.container{max-width:900px;margin:0 auto}
+.card{background:#fff;padding:16px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,0.06)}
+button{padding:8px 12px;border-radius:6px;border:none;background:#007bff;color:#fff;cursor:pointer}
+.output{margin-top:12px;background:#f9fafb;padding:8px;border-radius:6px}
+pre{white-space:pre-wrap}
